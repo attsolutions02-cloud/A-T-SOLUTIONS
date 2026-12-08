@@ -36,7 +36,7 @@ header.site{
   background:rgba(10,18,32,.88); backdrop-filter:blur(10px);
   border-bottom:1px solid var(--line-soft);
 }
-.navbar{display:flex; align-items:center; justify-content:space-between; padding:16px 0; gap:20px;}
+.navbar{display:flex; align-items:center; justify-content:space-between; padding-top:16px; padding-bottom:16px; gap:20px;}
 .brand{display:flex; flex-direction:column; text-decoration:none; line-height:1.15;}
 .brand-mark{font-family:'Rubik',sans-serif; font-weight:800; font-size:21px; letter-spacing:.04em;}
 .brand-mark span{color:var(--gold);}
@@ -298,3 +298,39 @@ footer.site{border-top:1px solid var(--line-soft); padding:44px 0; background:va
 .reveal.in{opacity:1; transform:none;}
 @media (prefers-reduced-motion: reduce){ .reveal{opacity:1; transform:none;} }
 .band-bg.flip img{transform:scaleX(-1);}
+
+/* ===== Theme: light blue + serif headings (Executive x Clean Blue) ===== */
+:root{--bg:#F6F8FB;--bg-2:#EAF0F7;--panel:#FFFFFF;--panel-solid:#FFFFFF;--ink:#0E1E36;--ink-muted:#516079;--gold:#1E4B8F;--gold-bright:#2A63B5;--line:rgba(30,75,143,.28);--line-soft:rgba(14,30,54,.08);--radius:8px;--accent:#8A6A3A;}
+body{font-family:'Manrope',sans-serif;}
+h1,h2,h3,h4,.hub-center,.statement,.stat b,.brand-mark{font-family:'Playfair Display',Georgia,serif !important;letter-spacing:0;}
+.step-num{font-family:'Manrope',sans-serif !important;}
+.brand-mark span{color:var(--accent);}
+.eyebrow{color:var(--accent);}
+header.site{background:rgba(255,255,255,.95);box-shadow:0 1px 0 var(--line-soft);}
+nav.links a{color:#33445E;} nav.links a.nav-cta{background:var(--ink);color:#fff !important;border-radius:6px;}
+.btn{border-radius:6px;} .btn-gold{background:var(--gold);color:#fff;border-color:var(--gold);} .btn-gold:hover{background:var(--ink);border-color:var(--ink);}
+.btn-line{background:#fff;color:var(--ink);border-color:var(--ink);}
+.band-bg img{filter:grayscale(1) contrast(1.05);}
+.band-bg::after,.band-bg.heavy::after,.band-bg.even::after{background:linear-gradient(90deg,rgba(246,248,251,.97) 0%,rgba(246,248,251,.9) 50%,rgba(234,240,247,.78) 100%);}
+.hero .band-bg img{filter:grayscale(.85);}
+.hero .band-bg::after{background:linear-gradient(90deg,rgba(14,30,54,.92),rgba(30,75,143,.45));}
+.hero h1,.hero .lead{color:#fff;} .hero .gold{color:#D9C29A;} .hero .eyebrow{color:#D9C29A;} .hero .rule{background:#D9C29A;}
+.hero .btn-gold{background:#fff;color:var(--ink);border-color:#fff;} .hero .btn-line{background:transparent;color:#fff;border-color:rgba(255,255,255,.7);}
+.card,.stat,.threat,.pair div,.lesson,.banner{background:#fff;border:1px solid var(--line-soft);box-shadow:0 10px 30px rgba(14,30,54,.07);backdrop-filter:none;}
+.card.topline{border-top:3px solid var(--accent);}
+.icon{background:#EAF0F7;color:var(--gold);border-radius:8px;}
+.chip{background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:6px;}
+.hub-center{background:var(--ink);color:#fff;box-shadow:0 0 0 10px rgba(30,75,143,.08),0 20px 50px rgba(14,30,54,.2);}
+.hub-center svg{color:#D9C29A;}
+.node{background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 6px 18px rgba(14,30,54,.05);}
+.hub::before{border-color:rgba(30,75,143,.2);}
+.step-num{background:#fff;color:var(--gold);border-color:var(--line);} .step:last-child .step-num{background:var(--ink);color:#fff;}
+.steps::before{background:var(--line);opacity:1;}
+.pillar{border-radius:8px;} .pillar img{filter:grayscale(.9);} .pillar h3{color:#fff;} .pillar p{color:#DCE3EE;} .pillar .eyebrow,.pillar .more{color:#D9C29A;}
+.pillar::before{background:linear-gradient(180deg,rgba(14,30,54,.15),rgba(14,30,54,.93) 70%);}
+.card.highlight{background:var(--ink);color:#fff;border-color:var(--ink);} .card.highlight p,.card.highlight .k{color:#fff;}
+.lesson b,.stat b{color:var(--gold);}
+.statement{color:var(--gold);}
+.cform input,.cform textarea,.cform select{background:#F6F8FB;border-color:var(--line-soft);color:var(--ink);border-radius:6px;}
+footer.site{background:var(--ink);} footer .brand-mark,footer small,footer .foot nav a{color:#DCE3EE;} footer .gold{color:#D9C29A;}
+footer.site small,footer.site small a{color:#B9C4D6;}
