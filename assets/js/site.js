@@ -8,15 +8,15 @@
     var closeMenu = function () {
       siteNav.classList.remove('is-open');
       menuButton.setAttribute('aria-expanded', 'false');
-      menuButton.textContent = 'MENU';
+      menuButton.textContent = menuButton.dataset.open || 'MENU';
     };
     menuButton.addEventListener('click', function () {
       var isOpen = siteNav.classList.toggle('is-open');
       menuButton.setAttribute('aria-expanded', String(isOpen));
-      menuButton.textContent = isOpen ? 'CLOSE' : 'MENU';
+      menuButton.textContent = isOpen ? (menuButton.dataset.close || 'CLOSE') : (menuButton.dataset.open || 'MENU');
     });
     siteNav.querySelectorAll('a').forEach(function (link) { link.addEventListener('click', closeMenu); });
-    window.addEventListener('resize', function () { if (window.innerWidth > 900) closeMenu(); });
+    window.addEventListener('resize', function () { if (window.innerWidth > 1100) closeMenu(); });
   }
 
   // Fade sections in as they scroll into view
