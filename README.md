@@ -6,7 +6,7 @@ The public website is:
 
 **https://attacticalsolutions.com/**
 
-Google Search Console ownership is **not** finished yet. The site is ready for the real verification tag, and that tag has to come from Google. Do not type an example code into the site.
+The current administrator's Google verification meta tag is in `index.html`. Ownership is still not finished until that tag is on the live homepage and Google says the property is verified. Do not replace that tag with an example code.
 
 ## 1. Project overview
 
@@ -136,17 +136,18 @@ You can keep both properties. The URL-prefix property is the one this website fi
 
 5. Copy that whole line. Google creates the code. Do not invent one, do not reuse an example from the internet, and do not commit a password or an API key.
 
-### Where to paste it
+### Where the tag lives
 
-Open `index.html`. Near the top, inside `<head>`, this comment marks the line:
+Open `index.html`. Near the top, inside `<head>`, the current tag sits under this comment:
 
 ```html
-<!-- GOOGLE SEARCH CONSOLE: paste the verification meta tag on the next line. Instructions are in README.md under "Google Search Console setup". Use the exact tag Google gives you. Do not invent a token. -->
+<!-- GOOGLE SEARCH CONSOLE: this is the HTML tag for the URL-prefix property https://attacticalsolutions.com/. Keep it while that owner needs to stay verified. A future owner adds their own tag on the next line. See README.md. -->
+<meta name="google-site-verification" content="..." />
 ```
 
-Paste Google's meta tag on the next line, still inside `<head>`, before `</head>`. Leave the comment so the next person can find the spot. The homepage is the only page that needs this tag for the property `https://attacticalsolutions.com/`.
+The homepage is the only page that needs this tag for the property `https://attacticalsolutions.com/`. Leave the existing tag in place.
 
-If a second person verifies later, paste their tag on its own line as well. Each verified owner has a different code. Keep every current owner's tag until that person has another way to prove ownership. See [Ownership and handover](#7-google-search-console-ownership-and-handover).
+If a second person verifies later, paste their tag on its own line under the comment, still inside `<head>`. Each verified owner has a different code. Keep every current owner's tag until that person has another way to prove ownership. See [Ownership and handover](#7-google-search-console-ownership-and-handover).
 
 ### Publish the tag
 
