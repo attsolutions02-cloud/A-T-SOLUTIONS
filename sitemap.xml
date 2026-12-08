@@ -1,8 +1,123 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://attacticalsolutions.com/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://attacticalsolutions.com/communities.html</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://attacticalsolutions.com/corporate.html</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://attacticalsolutions.com/programs.html</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://attacticalsolutions.com/who-we-are.html</loc><lastmod>2026-12-08</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://attacticalsolutions.com/</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://attacticalsolutions.com/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://attacticalsolutions.com/he/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://attacticalsolutions.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://attacticalsolutions.com/fr/"/>
+  </url>
+  <url><loc>https://attacticalsolutions.com/communities.html</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://attacticalsolutions.com/communities.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://attacticalsolutions.com/he/communities.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://attacticalsolutions.com/es/communities.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://attacticalsolutions.com/fr/communities.html"/>
+  </url>
+  <url><loc>https://attacticalsolutions.com/corporate.html</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://attacticalsolutions.com/corporate.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://attacticalsolutions.com/he/corporate.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://attacticalsolutions.com/es/corporate.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://attacticalsolutions.com/fr/corporate.html"/>
+  </url>
+  <url><loc>https://attacticalsolutions.com/programs.html</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://attacticalsolutions.com/programs.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://attacticalsolutions.com/he/programs.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://attacticalsolutions.com/es/programs.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://attacticalsolutions.com/fr/programs.html"/>
+  </url>
+  <url><loc>https://attacticalsolutions.com/who-we-are.html</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://attacticalsolutions.com/who-we-are.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://attacticalsolutions.com/he/who-we-are.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://attacticalsolutions.com/es/who-we-are.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://attacticalsolutions.com/fr/who-we-are.html"/>
+  </url>
+  <url><loc>https://attacticalsolutions.com/he/</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://attacticalsolutions.com/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://attacticalsolutions.com/he/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://attacticalsolutions.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://attacticalsolutions.com/fr/"/>
+  </url>
+  <url><loc>https://attacticalsolutions.com/he/communities.html</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://attacticalsolutions.com/communities.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://attacticalsolutions.com/he/communities.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://attacticalsolutions.com/es/communities.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://attacticalsolutions.com/fr/communities.html"/>
+  </url>
+  <url><loc>https://attacticalsolutions.com/he/corporate.html</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://attacticalsolutions.com/corporate.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://attacticalsolutions.com/he/corporate.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://attacticalsolutions.com/es/corporate.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://attacticalsolutions.com/fr/corporate.html"/>
+  </url>
+  <url><loc>https://attacticalsolutions.com/he/programs.html</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://attacticalsolutions.com/programs.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://attacticalsolutions.com/he/programs.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://attacticalsolutions.com/es/programs.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://attacticalsolutions.com/fr/programs.html"/>
+  </url>
+  <url><loc>https://attacticalsolutions.com/he/who-we-are.html</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://attacticalsolutions.com/who-we-are.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://attacticalsolutions.com/he/who-we-are.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://attacticalsolutions.com/es/who-we-are.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://attacticalsolutions.com/fr/who-we-are.html"/>
+  </url>
+  <url><loc>https://attacticalsolutions.com/es/</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://attacticalsolutions.com/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://attacticalsolutions.com/he/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://attacticalsolutions.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://attacticalsolutions.com/fr/"/>
+  </url>
+  <url><loc>https://attacticalsolutions.com/es/communities.html</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://attacticalsolutions.com/communities.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://attacticalsolutions.com/he/communities.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://attacticalsolutions.com/es/communities.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://attacticalsolutions.com/fr/communities.html"/>
+  </url>
+  <url><loc>https://attacticalsolutions.com/es/corporate.html</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://attacticalsolutions.com/corporate.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://attacticalsolutions.com/he/corporate.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://attacticalsolutions.com/es/corporate.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://attacticalsolutions.com/fr/corporate.html"/>
+  </url>
+  <url><loc>https://attacticalsolutions.com/es/programs.html</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://attacticalsolutions.com/programs.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://attacticalsolutions.com/he/programs.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://attacticalsolutions.com/es/programs.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://attacticalsolutions.com/fr/programs.html"/>
+  </url>
+  <url><loc>https://attacticalsolutions.com/es/who-we-are.html</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://attacticalsolutions.com/who-we-are.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://attacticalsolutions.com/he/who-we-are.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://attacticalsolutions.com/es/who-we-are.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://attacticalsolutions.com/fr/who-we-are.html"/>
+  </url>
+  <url><loc>https://attacticalsolutions.com/fr/</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://attacticalsolutions.com/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://attacticalsolutions.com/he/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://attacticalsolutions.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://attacticalsolutions.com/fr/"/>
+  </url>
+  <url><loc>https://attacticalsolutions.com/fr/communities.html</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://attacticalsolutions.com/communities.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://attacticalsolutions.com/he/communities.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://attacticalsolutions.com/es/communities.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://attacticalsolutions.com/fr/communities.html"/>
+  </url>
+  <url><loc>https://attacticalsolutions.com/fr/corporate.html</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://attacticalsolutions.com/corporate.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://attacticalsolutions.com/he/corporate.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://attacticalsolutions.com/es/corporate.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://attacticalsolutions.com/fr/corporate.html"/>
+  </url>
+  <url><loc>https://attacticalsolutions.com/fr/programs.html</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://attacticalsolutions.com/programs.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://attacticalsolutions.com/he/programs.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://attacticalsolutions.com/es/programs.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://attacticalsolutions.com/fr/programs.html"/>
+  </url>
+  <url><loc>https://attacticalsolutions.com/fr/who-we-are.html</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://attacticalsolutions.com/who-we-are.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://attacticalsolutions.com/he/who-we-are.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://attacticalsolutions.com/es/who-we-are.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://attacticalsolutions.com/fr/who-we-are.html"/>
+  </url>
 </urlset>
