@@ -10,13 +10,18 @@ Google Search Console ownership is **not** finished yet. The site is ready for t
 
 ## 1. Project overview
 
-A&T Tactical Solutions (also written A&T Solutions) is a security consulting and tactical training company. The website explains three areas of work that are already written on the pages:
+A&T Tactical Solutions (also written A&T Solutions) is a security consulting and tactical training company. The website explains the work already written on the pages: community security and preparedness, security consulting for companies and infrastructure projects, and tactical and civilian critical-response training. It also has a page about the leadership team and a contact section on the homepage.
 
-- Community security and preparedness for Jewish communities
-- Security consulting for companies and infrastructure projects
-- Tactical and civilian critical-response training
+The same pages are published in four languages:
 
-It also has a page about the leadership team and a contact section on the homepage.
+| Language | Folder | Example |
+| --- | --- | --- |
+| English | repository root | `https://attacticalsolutions.com/` |
+| Hebrew | `he/` | `https://attacticalsolutions.com/he/` |
+| Spanish | `es/` | `https://attacticalsolutions.com/es/` |
+| French | `fr/` | `https://attacticalsolutions.com/fr/` |
+
+Hebrew pages use `lang="he"` and `dir="rtl"`. Each page has `hreflang` links to the other languages. The English homepage is the `x-default` page.
 
 ### Technology stack
 
@@ -24,7 +29,8 @@ The site is static HTML, CSS and a small JavaScript file. There is no build step
 
 | Piece | Where it lives |
 | --- | --- |
-| Pages | `index.html`, `communities.html`, `corporate.html`, `programs.html`, `who-we-are.html` |
+| English pages | `index.html`, `communities.html`, `corporate.html`, `programs.html`, `who-we-are.html` |
+| Hebrew, Spanish, French | `he/`, `es/`, `fr/` — the same five pages in each folder |
 | Design | `assets/css/site.css` |
 | Menu, year and contact form | `assets/js/site.js` |
 | Photographs | `assets/img/` |
@@ -197,26 +203,19 @@ The sitemap lists the public pages Google should know about.
 
 It is written by hand. Nothing generates it during deploy. Because the workflow uploads the repository root, the file is published at the site root automatically.
 
-The sitemap includes only these pages:
+The sitemap lists the five English pages and the same five pages in Hebrew, Spanish and French. That is 20 URLs. Each entry includes `hreflang` links so Google can see that those pages are translations of each other. Keep those links. Do not replace this file with a list of only the English pages.
 
-- `https://attacticalsolutions.com/`
-- `https://attacticalsolutions.com/communities.html`
-- `https://attacticalsolutions.com/corporate.html`
-- `https://attacticalsolutions.com/programs.html`
-- `https://attacticalsolutions.com/who-we-are.html`
-
-The homepage contact section is part of `index.html` (`/#contact`). It is not a separate page, so it is not listed on its own. `index.html` is the same page as `/`. The canonical address is the one with the trailing slash, and that is the one in the sitemap.
+The homepage contact section is part of `index.html` (`/#contact`). It is not a separate page, so it is not listed on its own. `index.html` is the same page as `/`, and `he/index.html` is the same page as `/he/`. The canonical address is the one with the trailing slash, and that is the one in the sitemap.
 
 Each entry has a `<lastmod>` date. That date is the day the page content was last updated (8 December 2026 at the time this sitemap was written). When you change a page, change its `<lastmod>` to the day you change it, in `YYYY-MM-DD` form. Use the real day. Do not invent a date, and do not refresh every date when you only changed one page.
 
 ### Add a new public page
 
-1. Create the HTML file in the repository root, following the `<head>` pattern of the existing pages: its own title, its own meta description, a canonical URL on `https://attacticalsolutions.com/`, one H1, and `index, follow` in the robots meta tag.
-2. Link the page from the navigation and the footer on every page.
-3. Add a `<url>` block to `sitemap.xml` with the absolute `https://` address and today's `<lastmod>`.
-4. Add the same title and description to `seo-config.json` so the checklist stays complete. The HTML file still wins if they differ.
-5. Merge to `main` and wait for the deploy.
-6. Open `https://attacticalsolutions.com/sitemap.xml` and confirm the new address is there.
+1. Create the HTML file, following the `<head>` pattern of the existing pages: its own title, its own meta description, a canonical URL on `https://attacticalsolutions.com/`, one H1, and `index, follow` in the robots meta tag. Add the Hebrew, Spanish and French versions in `he/`, `es/` and `fr/`, each with its own canonical URL and the same set of `hreflang` links.
+2. Link the new page from the navigation and the footer in every language.
+3. Add a `<url>` block to `sitemap.xml` for each language. Give each block the absolute `https://` address, today's `<lastmod>`, and `xhtml:link` alternates for `en`, `he`, `es` and `fr`, matching the blocks already in the file.
+4. Merge to `main` and wait for the deploy.
+5. Open `https://attacticalsolutions.com/sitemap.xml` and confirm the new addresses are there.
 
 Do not list draft files, test pages, `localhost`, the Vercel address, or the `github.io` address. Do not list a page that has `noindex` in its robots meta tag.
 
@@ -451,7 +450,7 @@ GitHub Pages:
 
 Use this when a new person takes over. Tick each line only after you have seen it work.
 
-- [ ] The new person can open `https://attacticalsolutions.com/` and the five public pages.
+- [ ] The new person can open `https://attacticalsolutions.com/` and the English, Hebrew, Spanish and French pages.
 - [ ] They can sign in to GitHub and open `erezoren/A-T-SOLUTIONS`.
 - [ ] Their GitHub role is Admin if they will manage the site, or Write if they will only edit pages.
 - [ ] They have accepted the collaborator invitation.
