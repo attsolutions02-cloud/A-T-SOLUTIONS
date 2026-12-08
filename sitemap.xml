@@ -1,15 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://attacticalsolutions.com/</loc>
-    <lastmod>2026-08-17</lastmod>
-  </url>
-  <url>
-    <loc>https://attacticalsolutions.com/who-we-are.html</loc>
-    <lastmod>2026-08-17</lastmod>
-  </url>
-  <url>
-    <loc>https://attacticalsolutions.com/programs.html</loc>
-    <lastmod>2026-08-17</lastmod>
-  </url>
+  <url><loc>https://attacticalsolutions.com/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://attacticalsolutions.com/communities.html</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://attacticalsolutions.com/corporate.html</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://attacticalsolutions.com/programs.html</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://attacticalsolutions.com/who-we-are.html</loc><lastmod>2026-12-08</lastmod></url>
 </urlset>
