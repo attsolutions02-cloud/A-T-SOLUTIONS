@@ -1,18 +1,32 @@
 {
-  "current_base_url": "https://erezoren.github.io/A-T-SOLUTIONS/",
-  "future_base_url": "https://attacticalsolutions.com/",
+  "production_url": "https://attacticalsolutions.com/",
+  "github_pages_project_url": "https://erezoren.github.io/A-T-SOLUTIONS/",
+  "note": "The HTML files are the source of truth for titles, descriptions and canonical URLs. This file is a checklist so a future editor can see every public page in one place. The GitHub Pages project URL redirects to the production URL. Do not treat https://a-t-solutions.vercel.app/ as the canonical site.",
   "pages": {
     "index.html": {
-      "title": "Security Consulting & Tactical Training | A&T Solutions",
-      "description": "A&T Solutions provides security consulting, risk assessment, tactical training, civilian critical-response training, and rapid-response capability worldwide."
+      "url": "https://attacticalsolutions.com/",
+      "title": "A&T Tactical Solutions | Community & Corporate Security Consulting",
+      "description": "Security consulting and tactical solutions: protecting Jewish communities worldwide, and securing companies and infrastructure projects in Israel and abroad."
     },
-    "who-we-are.html": {
-      "title": "About A&T Solutions | Security & Tactical Training Experts",
-      "description": "Meet A&T Solutions, experienced security practitioners delivering civilian preparedness, critical-response training, and tailored security consulting worldwide."
+    "communities.html": {
+      "url": "https://attacticalsolutions.com/communities.html",
+      "title": "Community Security & Preparedness for Jewish Communities | A&T Tactical Solutions",
+      "description": "Protective solutions for Jewish communities worldwide: security mapping, training, emergency and standby teams, and equipment and technology."
+    },
+    "corporate.html": {
+      "url": "https://attacticalsolutions.com/corporate.html",
+      "title": "Corporate & Infrastructure Security Consulting | A&T Tactical Solutions",
+      "description": "Tactical solutions for infrastructure projects: field operations, security audits, target-country risk mapping and security escort, in Israel and worldwide."
     },
     "programs.html": {
-      "title": "Civilian Critical Response & Tactical Training | A&T Solutions",
-      "description": "Civilian critical-response and tactical training covering threat assessment, situational awareness, self-defense, scene management, tactical medicine, CQB, and more."
+      "url": "https://attacticalsolutions.com/programs.html",
+      "title": "Tactical & Civilian Critical-Response Training | A&T Tactical Solutions",
+      "description": "Tailored tactical and civilian critical-response training for communities, security teams and civilians, armed and unarmed, built after an on-site assessment."
+    },
+    "who-we-are.html": {
+      "url": "https://attacticalsolutions.com/who-we-are.html",
+      "title": "About A&T Tactical Solutions | Leadership & Team",
+      "description": "A&T Tactical Solutions is led by special-forces veterans, backed by dozens of instructors and consultants with proven operational experience."
     }
   }
 }

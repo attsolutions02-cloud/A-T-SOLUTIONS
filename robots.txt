@@ -1,3 +1,8 @@
+# A&T Tactical Solutions — https://attacticalsolutions.com/
+# Allows search engines to crawl public pages, CSS, JavaScript and images.
+# Leave this file open. Blocking / or /assets/ would hide the site or its design from Google.
+# Instructions: README.md, section "robots.txt".
+
 User-agent: *
 Allow: /
 
