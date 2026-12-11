@@ -1,20 +1,16 @@
 #!/usr/bin/env python3
-from pathlib import Path
+"""The custom domain is already the live production site.
 
-ROOT = Path(__file__).resolve().parent
-OLD = "https://erezoren.github.io/A-T-SOLUTIONS/"
-NEW = "https://attacticalsolutions.com/"
+An earlier version of this script rewrote canonical URLs from
+https://erezoren.github.io/A-T-SOLUTIONS/ to https://attacticalsolutions.com/
+and activated the CNAME file. That switch has already happened.
 
-for name in ["index.html", "who-we-are.html", "programs.html", "robots.txt", "sitemap.xml"]:
-    path = ROOT / name
-    text = path.read_text(encoding="utf-8")
-    path.write_text(text.replace(OLD, NEW), encoding="utf-8")
+The old script did not know about every page, and it deleted CNAME.ready.
+It must not be run again. This file now exits without changing anything.
 
-ready = ROOT / "CNAME.ready"
-cname = ROOT / "CNAME"
-if ready.exists():
-    cname.write_text(ready.read_text(encoding="utf-8"), encoding="utf-8")
-    ready.unlink()
+Read README.md before changing the domain, sitemap, or Search Console setup.
+"""
 
-print("Switched canonical, Open Graph, structured-data, robots and sitemap URLs to", NEW)
-print("Activated CNAME for attacticalsolutions.com")
+print("No files were changed.")
+print("Production URL: https://attacticalsolutions.com/")
+print("The custom domain is already live. See README.md.")

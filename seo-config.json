@@ -1,18 +1,113 @@
 {
-  "current_base_url": "https://erezoren.github.io/A-T-SOLUTIONS/",
-  "future_base_url": "https://attacticalsolutions.com/",
+  "production_url": "https://attacticalsolutions.com/",
+  "github_pages_project_url": "https://erezoren.github.io/A-T-SOLUTIONS/",
+  "languages": [
+    "en",
+    "he",
+    "es",
+    "fr"
+  ],
+  "note": "The HTML files are the source of truth. This file is a checklist of the public pages and is not used by the build. The GitHub Pages project URL redirects to the production URL.",
   "pages": {
-    "index.html": {
-      "title": "Security Consulting & Tactical Training | A&T Solutions",
-      "description": "A&T Solutions provides security consulting, risk assessment, tactical training, civilian critical-response training, and rapid-response capability worldwide."
+    "communities.html": {
+      "url": "https://attacticalsolutions.com/communities.html",
+      "title": "Community Security & Preparedness | A&T Tactical Solutions",
+      "description": "Protective solutions for communities worldwide: security mapping, training and drills, emergency and standby teams, equipment and technology — with support at every stage."
     },
-    "who-we-are.html": {
-      "title": "About A&T Solutions | Security & Tactical Training Experts",
-      "description": "Meet A&T Solutions, experienced security practitioners delivering civilian preparedness, critical-response training, and tailored security consulting worldwide."
+    "corporate.html": {
+      "url": "https://attacticalsolutions.com/corporate.html",
+      "title": "Corporate & Infrastructure Security Consulting | A&T Tactical Solutions",
+      "description": "Tactical solutions for operational problems in infrastructure projects: field operations, security audits, target-country risk mapping and security escort — worldwide."
+    },
+    "es/communities.html": {
+      "url": "https://attacticalsolutions.com/es/communities.html",
+      "title": "Seguridad y preparación comunitaria | A&T Tactical Solutions",
+      "description": "Soluciones de protección para comunidades de todo el mundo: diagnóstico de seguridad, formación y simulacros, equipos de emergencia y de guardia, equipamiento y tecnología, con acompañamiento en cada etapa."
+    },
+    "es/corporate.html": {
+      "url": "https://attacticalsolutions.com/es/corporate.html",
+      "title": "Consultoría de seguridad para empresas e infraestructura | A&T Tactical Solutions",
+      "description": "Soluciones tácticas para problemas operativos en proyectos de infraestructura: operaciones de campo, auditorías de seguridad, mapeo de riesgos en el país de destino y acompañamiento de seguridad, en todo el mundo."
+    },
+    "es/index.html": {
+      "url": "https://attacticalsolutions.com/es/",
+      "title": "A&T Tactical Solutions | Consultoría de seguridad para comunidades y empresas",
+      "description": "Consultoría de seguridad y soluciones tácticas: protección de comunidades y seguridad para empresas y proyectos de infraestructura en todo el mundo."
+    },
+    "es/programs.html": {
+      "url": "https://attacticalsolutions.com/es/programs.html",
+      "title": "Formación táctica y de respuesta ante emergencias para civiles | A&T Tactical Solutions",
+      "description": "Formación táctica y de respuesta ante emergencias para civiles, armados y desarmados, diseñada tras una evaluación sobre el terreno: respuesta táctica, gestión de la escena, medicina táctica, conciencia situacional y más."
+    },
+    "es/who-we-are.html": {
+      "url": "https://attacticalsolutions.com/es/who-we-are.html",
+      "title": "Sobre A&T Tactical Solutions | Dirección y equipo",
+      "description": "A&T Tactical Solutions está dirigida por veteranos de fuerzas especiales, con el respaldo de decenas de instructores y consultores con experiencia operativa comprobada."
+    },
+    "fr/communities.html": {
+      "url": "https://attacticalsolutions.com/fr/communities.html",
+      "title": "Sécurité et préparation des communautés | A&T Tactical Solutions",
+      "description": "Solutions de protection pour les communautés du monde entier : diagnostic de sécurité, formations et exercices, équipes d’urgence et d’astreinte, équipement et technologie, avec un accompagnement à chaque étape."
+    },
+    "fr/corporate.html": {
+      "url": "https://attacticalsolutions.com/fr/corporate.html",
+      "title": "Conseil en sécurité pour entreprises et infrastructures | A&T Tactical Solutions",
+      "description": "Solutions tactiques aux problèmes opérationnels des projets d’infrastructure : opérations de terrain, audits de sécurité, cartographie des risques du pays cible et accompagnement sécuritaire, dans le monde entier."
+    },
+    "fr/index.html": {
+      "url": "https://attacticalsolutions.com/fr/",
+      "title": "A&T Tactical Solutions | Conseil en sécurité pour communautés et entreprises",
+      "description": "Conseil en sécurité et solutions tactiques : protection des communautés et sécurisation des entreprises et des projets d’infrastructure dans le monde entier."
+    },
+    "fr/programs.html": {
+      "url": "https://attacticalsolutions.com/fr/programs.html",
+      "title": "Formation tactique et réponse aux situations critiques pour civils | A&T Tactical Solutions",
+      "description": "Formations tactiques et de réponse aux situations critiques pour civils, armés ou non, conçues après une évaluation sur place : réponse tactique, gestion de scène, médecine tactique, conscience situationnelle et plus encore."
+    },
+    "fr/who-we-are.html": {
+      "url": "https://attacticalsolutions.com/fr/who-we-are.html",
+      "title": "À propos d’A&T Tactical Solutions | Direction et équipe",
+      "description": "A&T Tactical Solutions est dirigée par des vétérans des forces spéciales, appuyés par des dizaines d’instructeurs et de consultants à l’expérience opérationnelle confirmée."
+    },
+    "he/communities.html": {
+      "url": "https://attacticalsolutions.com/he/communities.html",
+      "title": "ביטחון ומוכנות קהילתית | A&T Tactical Solutions",
+      "description": "פתרונות הגנה לקהילות בכל העולם: מיפוי ביטחוני, הכשרות ותרגולים, צוותי חירום וכוננות, ציוד וטכנולוגיה — עם ליווי בכל שלב."
+    },
+    "he/corporate.html": {
+      "url": "https://attacticalsolutions.com/he/corporate.html",
+      "title": "ייעוץ ביטחוני לחברות ולתשתיות | A&T Tactical Solutions",
+      "description": "פתרונות טקטיים לבעיות תפעול בפרויקטי תשתית: פעילות שטח, בקרה ביטחונית, מיפוי סיכונים במדינות יעד וליווי ביטחוני — בכל העולם."
+    },
+    "he/index.html": {
+      "url": "https://attacticalsolutions.com/he/",
+      "title": "A&T Tactical Solutions | ייעוץ ביטחוני לקהילות ולחברות",
+      "description": "ייעוץ ביטחוני ופתרונות טקטיים: הגנה על קהילות ואבטחת חברות ופרויקטי תשתית בכל העולם."
+    },
+    "he/programs.html": {
+      "url": "https://attacticalsolutions.com/he/programs.html",
+      "title": "הדרכות טקטיות ותגובה לאירועי חירום לאזרחים | A&T Tactical Solutions",
+      "description": "הדרכות טקטיות ותגובה לאירועי חירום לאזרחים — חמושים ולא חמושים — שנבנות אחרי הערכה בשטח: תגובה טקטית, ניהול זירה, רפואה טקטית, מודעות מצבית ועוד."
+    },
+    "he/who-we-are.html": {
+      "url": "https://attacticalsolutions.com/he/who-we-are.html",
+      "title": "על A&T Tactical Solutions | הנהלה וצוות",
+      "description": "את A&T Tactical Solutions מובילים יוצאי יחידות מיוחדות, ולצידם עשרות מדריכים ויועצים בעלי ניסיון מבצעי מוכח."
+    },
+    "index.html": {
+      "url": "https://attacticalsolutions.com/",
+      "title": "A&T Tactical Solutions | Community & Corporate Security Consulting",
+      "description": "Security consulting and tactical solutions: protecting communities and securing companies and infrastructure projects worldwide."
     },
     "programs.html": {
-      "title": "Civilian Critical Response & Tactical Training | A&T Solutions",
-      "description": "Civilian critical-response and tactical training covering threat assessment, situational awareness, self-defense, scene management, tactical medicine, CQB, and more."
+      "url": "https://attacticalsolutions.com/programs.html",
+      "title": "Tactical & Civilian Critical-Response Training | A&T Tactical Solutions",
+      "description": "Tailored tactical and civilian critical-response training — armed and unarmed — built after an on-site assessment: tactical response, scene management, tactical medicine, situational awareness and more."
+    },
+    "who-we-are.html": {
+      "url": "https://attacticalsolutions.com/who-we-are.html",
+      "title": "About A&T Tactical Solutions | Leadership & Team",
+      "description": "A&T Tactical Solutions is led by special-forces veterans, backed by dozens of instructors and consultants with proven operational experience."
     }
   }
 }
